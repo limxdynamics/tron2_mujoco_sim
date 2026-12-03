@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/python-%E2%89%A53.10-2f6feb" alt="Python >= 3.10">
   <img src="https://img.shields.io/badge/MuJoCo-%E2%89%A53.2.2-2f6feb" alt="MuJoCo >= 3.2.2">
   <img src="https://img.shields.io/badge/limxsdk-4.0.2-2f6feb" alt="limxsdk 4.0.2">
+  <a href="https://huggingface.co/spaces/limxdynamics/tron2-teleop"><img src="https://img.shields.io/badge/Try%20in%20browser-TRON2%20Teleop-FF9D00?logo=huggingface&logoColor=white" alt="Try in browser: TRON2 Teleop"></a>
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 <p align="center"><sub>For partnership and procurement inquiries, contact <a href="mailto:opensource@limxdynamics.com">opensource@limxdynamics.com</a></sub></p>
